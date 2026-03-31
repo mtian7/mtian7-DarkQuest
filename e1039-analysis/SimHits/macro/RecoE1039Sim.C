@@ -46,16 +46,16 @@ using namespace std;
  * for Aprime signal, is_displaced to always set to True
  */
 
-int RecoE1039Sim(const int nevents = 200,
-                 const int isim = 1,
+int RecoE1039Sim(const int nevents = 10000,
+                 const int isim = 2,
                  const int igun = 0,
                  const double zvertex = -300, // target_coil_pos_z
                  const bool do_displaced_tracking = true,
                  const bool do_analysis = true,
                  bool run_pileup = false,
-                 std::string input_file = "Brem_0.550000_z500_600_eps_-5.4",
+                 std::string input_file = "Brem_1.350000_z500_600_eps_-4.8",
                  std::string input_path = "$HepMC_DIR/",
-                 std::string out_file = "output.root",
+                 std::string out_file = "electrons_Brem_1.350000_z500_600_eps-4.8.root",
                  std::string out_path = "./",
                  std::string pileup_file = "/pnfs/e1039/persistent/users/apun/bkg_study/e1039pythiaGen_26Oct21/10_bkge1039_pythia_wshielding_100M.root",
                  const int verbosity = 0)

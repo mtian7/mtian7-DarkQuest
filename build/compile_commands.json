@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/mtian7/DarkQuest/build",
+  "command": "/usr/bin/clang++ -Dsim_ana_EXPORTS  -std=c++0x -I/storage/spinquest/software/core-inst/include/ -pthread -std=c++17 -m64 -I/cvmfs/seaquest.opensciencegrid.org/seaquest/software/e1039/share/20250519/root/include -g -fPIC -o CMakeFiles/sim_ana.dir/DoEmbedding.cc.o -c /home/mtian7/DarkQuest/e1039-analysis/SimHits/src/DoEmbedding.cc",
+  "file": "/home/mtian7/DarkQuest/e1039-analysis/SimHits/src/DoEmbedding.cc",
+  "output": "CMakeFiles/sim_ana.dir/DoEmbedding.cc.o"
+},
+{
+  "directory": "/home/mtian7/DarkQuest/build",
+  "command": "/usr/bin/clang++ -Dsim_ana_EXPORTS  -std=c++0x -I/storage/spinquest/software/core-inst/include/ -pthread -std=c++17 -m64 -I/cvmfs/seaquest.opensciencegrid.org/seaquest/software/e1039/share/20250519/root/include -g -fPIC -o CMakeFiles/sim_ana.dir/SimAna.cc.o -c /home/mtian7/DarkQuest/e1039-analysis/SimHits/src/SimAna.cc",
+  "file": "/home/mtian7/DarkQuest/e1039-analysis/SimHits/src/SimAna.cc",
+  "output": "CMakeFiles/sim_ana.dir/SimAna.cc.o"
+},
+{
+  "directory": "/home/mtian7/DarkQuest/build",
+  "command": "/usr/bin/clang++ -Dsim_ana_EXPORTS  -std=c++0x -I/storage/spinquest/software/core-inst/include/ -pthread -std=c++17 -m64 -I/cvmfs/seaquest.opensciencegrid.org/seaquest/software/e1039/share/20250519/root/include -g -fPIC -o CMakeFiles/sim_ana.dir/sim_ana_Dict.cc.o -c /home/mtian7/DarkQuest/build/sim_ana_Dict.cc",
+  "file": "/home/mtian7/DarkQuest/build/sim_ana_Dict.cc",
+  "output": "CMakeFiles/sim_ana.dir/sim_ana_Dict.cc.o"
+}
+]

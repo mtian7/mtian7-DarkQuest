@@ -1,0 +1,3 @@
+/home/mtian7/DarkQuest/e1039-analysis/SimHits/install/lib/libsim_ana.so
+/home/mtian7/DarkQuest/e1039-analysis/SimHits/install/include/DoEmbedding.h
+/home/mtian7/DarkQuest/e1039-analysis/SimHits/install/include/SimAna.h
